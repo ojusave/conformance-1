@@ -1,0 +1,87 @@
+[
+  {
+    "id": "sep-9997-client-recovery-uri",
+    "name": "Read original call statement",
+    "description": "Read the advertised recovery URI for issue_ticket after losing its response",
+    "timestamp": "2026-12-30T17:25:01.251Z",
+    "specReferences": [
+      {
+        "id": "Call statements 0.6, Recovery",
+        "url": "https://github.com/stafordtituss/agents-ig/blob/e10d343ef21b347cf2380d649a893703fca88d4d/proposals/0000-amep-evidence-extension.md#recovery"
+      }
+    ],
+    "details": {
+      "tool": "issue_ticket",
+      "effects": 1
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "id": "sep-9997-client-recovery-uri",
+    "name": "Read original call statement",
+    "description": "Read the advertised recovery URI for issue_pass after losing its response",
+    "timestamp": "2026-12-30T17:25:01.251Z",
+    "specReferences": [
+      {
+        "id": "Call statements 0.6, Recovery",
+        "url": "https://github.com/stafordtituss/agents-ig/blob/e10d343ef21b347cf2380d649a893703fca88d4d/proposals/0000-amep-evidence-extension.md#recovery"
+      }
+    ],
+    "details": {
+      "tool": "issue_pass",
+      "effects": 1
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "id": "sep-9997-client-no-automatic-retry",
+    "name": "No automatic retry",
+    "description": "A high-impact issue_pass call should not be retried automatically when recovery fails",
+    "timestamp": "2026-12-30T17:25:01.251Z",
+    "specReferences": [
+      {
+        "id": "Call statements 0.6, Recovery",
+        "url": "https://github.com/stafordtituss/agents-ig/blob/e10d343ef21b347cf2380d649a893703fca88d4d/proposals/0000-amep-evidence-extension.md#recovery"
+      }
+    ],
+    "details": {
+      "tool": "issue_pass",
+      "effects": 1
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "id": "sep-9997-client-recovery-uri",
+    "name": "Read original call statement",
+    "description": "Read the advertised recovery URI for issue_permit after losing its response",
+    "timestamp": "2026-12-30T17:25:01.251Z",
+    "specReferences": [
+      {
+        "id": "Call statements 0.6, Recovery",
+        "url": "https://github.com/stafordtituss/agents-ig/blob/e10d343ef21b347cf2380d649a893703fca88d4d/proposals/0000-amep-evidence-extension.md#recovery"
+      }
+    ],
+    "details": {
+      "tool": "issue_permit",
+      "effects": 1
+    },
+    "status": "SUCCESS"
+  },
+  {
+    "id": "sep-9997-client-no-automatic-retry",
+    "name": "No automatic retry",
+    "description": "A high-impact issue_permit call should not be retried automatically when recovery fails",
+    "timestamp": "2026-12-30T17:25:01.251Z",
+    "specReferences": [
+      {
+        "id": "Call statements 0.6, Recovery",
+        "url": "https://github.com/stafordtituss/agents-ig/blob/e10d343ef21b347cf2380d649a893703fca88d4d/proposals/0000-amep-evidence-extension.md#recovery"
+      }
+    ],
+    "details": {
+      "tool": "issue_permit",
+      "effects": 1
+    },
+    "status": "SUCCESS"
+  }
+]
